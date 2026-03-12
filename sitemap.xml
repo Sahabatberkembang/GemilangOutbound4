@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <url>
+    <loc>https://gemilang-outbound4.vercel.app/</loc>
+    <lastmod>2026-03-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://gemilang-outbound4.vercel.app/images/hero.webp</image:loc>
+      <image:title>Gemilang Katun Outbound — EO Outbound Profesional Malang Batu</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://gemilang-outbound4.vercel.app/blog.html</loc>
+    <lastmod>2026-03-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gemilang-outbound4.vercel.app/images/hero.webp</image:loc>
+      <image:title>Blog Outbound Malang Batu — Gemilang Katun Outbound</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://gemilang-outbound4.vercel.app/artikel-1.html</loc>
+    <lastmod>2026-02-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://gemilang-outbound4.vercel.app/images/family_gathering.webp</image:loc>
+      <image:title>Tempat Family Gathering Private Di Batu</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://gemilang-outbound4.vercel.app/artikel-2.html</loc>
+    <lastmod>2026-02-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://gemilang-outbound4.vercel.app/images/trainer.webp</image:loc>
+      <image:title>Jasa Trainer Outbound Profesional Malang</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://gemilang-outbound4.vercel.app/artikel-3.html</loc>
+    <lastmod>2026-02-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://gemilang-outbound4.vercel.app/images/paralayang.webp</image:loc>
+      <image:title>Paket Outbound Paralayang Batu Malang</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://gemilang-outbound4.vercel.app/artikel-4.html</loc>
+    <lastmod>2026-02-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://gemilang-outbound4.vercel.app/images/syariah.webp</image:loc>
+      <image:title>Vendor Outbound Syariah Di Malang</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://gemilang-outbound4.vercel.app/artikel-5.html</loc>
+    <lastmod>2026-02-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://gemilang-outbound4.vercel.app/images/rafting.webp</image:loc>
+      <image:title>Paket Rafting Batu Malang Include Makan</image:title>
+    </image:image>
+  </url>
+
+</urlset>
